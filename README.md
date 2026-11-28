@@ -15,7 +15,7 @@
 ## Lint and Highlight
 
 * [CheckMake](https://github.com/mrtazz/checkmake) ⭐ 1,220 | 🐛 48 | 🌐 Go | 📅 2026-11-23
-* [Bake](https://github.com/EbodShojaei/bake) ⭐ 767 | 🐛 7 | 🌐 Python | 📅 2026-11-09 - Python-based Makefile formatter and linter that enforces consistent formatting according to Makefile best practices
+* [Bake](https://github.com/EbodShojaei/bake) ⭐ 768 | 🐛 7 | 🌐 Python | 📅 2026-11-09 - Python-based Makefile formatter and linter that enforces consistent formatting according to Makefile best practices
 * [Tree Sitter Support](https://github.com/alemuller/tree-sitter-make) ⭐ 51 | 🐛 23 | 🌐 C | 📅 2024-01-31
 
 ## Templates
@@ -24,9 +24,9 @@
 
 ## Alternatives
 
-* [Just](https://github.com/casey/just) ⭐ 36,876 | 🐛 176 | 🌐 Rust | 📅 2026-11-15 (Rust) [HN](https://news.ycombinator.com/item?id=34315779)
-* [Task](https://github.com/go-task/task) ⭐ 16,402 | 🐛 196 | 🌐 Go | 📅 2026-11-27 (Go)
-* [Ninja](https://github.com/ninja-build/ninja) ⭐ 13,390 | 🐛 443 | 🌐 C++ | 📅 2026-11-20
+* [Just](https://github.com/casey/just) ⭐ 36,894 | 🐛 176 | 🌐 Rust | 📅 2026-11-15 (Rust) [HN](https://news.ycombinator.com/item?id=34315779)
+* [Task](https://github.com/go-task/task) ⭐ 16,403 | 🐛 195 | 🌐 Go | 📅 2026-11-28 (Go)
+* [Ninja](https://github.com/ninja-build/ninja) ⭐ 13,392 | 🐛 443 | 🌐 C++ | 📅 2026-11-20
 * [Mage](https://github.com/magefile/mage) ⭐ 4,710 | 🐛 126 | 🌐 Go | 📅 2026-10-01 (Go)
 * [Fake](https://github.com/fsprojects/FAKE) ⭐ 1,328 | 🐛 61 | 🌐 F# | 📅 2026-11-07 (F#)
 * [dotnet-run-script](https://github.com/xt0rted/dotnet-run-script) ⭐ 135 | 🐛 34 | 🌐 C# | 📅 2026-11-11 (.NET - F#/C#)
@@ -44,7 +44,7 @@
 
 ### Plugins
 
-* [ptethng/telescope-makefile](https://github.com/ptethng/telescope-makefile) ⚠️ Archived - Simple [telescope](https://github.com/nvim-telescope/telescope.nvim) ⭐ 19,916 | 🐛 467 | 🌐 Lua | 📅 2026-11-20 extension to run GNU Make targets in [Neovim](https://neovim.io)
+* [ptethng/telescope-makefile](https://github.com/ptethng/telescope-makefile) ⚠️ Archived - Simple [telescope](https://github.com/nvim-telescope/telescope.nvim) ⭐ 19,922 | 🐛 467 | 🌐 Lua | 📅 2026-11-20 extension to run GNU Make targets in [Neovim](https://neovim.io)
 
 ## Bugs
 
@@ -76,4 +76,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._

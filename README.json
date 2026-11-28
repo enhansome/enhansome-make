@@ -46,7 +46,7 @@
             "open_issues": 7,
             "owner": "EbodShojaei",
             "repo": "bake",
-            "stars": 767,
+            "stars": 768,
             "topics": [
               "fmt",
               "formatter",
@@ -106,7 +106,7 @@
             "open_issues": 176,
             "owner": "casey",
             "repo": "just",
-            "stars": 36876,
+            "stars": 36894,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:23.699Z"
@@ -123,11 +123,11 @@
             "id": 83252983,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-27T15:09:51Z",
-            "open_issues": 196,
+            "last_commit": "2026-11-28T00:14:44Z",
+            "open_issues": 195,
             "owner": "go-task",
             "repo": "task",
-            "stars": 16402,
+            "stars": 16403,
             "topics": [
               "build-tool",
               "devops",
@@ -157,7 +157,7 @@
             "open_issues": 443,
             "owner": "ninja-build",
             "repo": "ninja",
-            "stars": 13390,
+            "stars": 13392,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:23.699Z"
@@ -326,7 +326,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:57:31.625Z",
+    "last_updated": "2026-11-28T15:48:26.574Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list about Make resources 🛠",
