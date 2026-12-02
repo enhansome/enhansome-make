@@ -106,7 +106,7 @@
             "open_issues": 176,
             "owner": "casey",
             "repo": "just",
-            "stars": 36940,
+            "stars": 36963,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:23.699Z"
@@ -123,11 +123,11 @@
             "id": 83252983,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-11-30T14:58:32Z",
-            "open_issues": 197,
+            "last_commit": "2026-12-02T00:17:45Z",
+            "open_issues": 195,
             "owner": "go-task",
             "repo": "task",
-            "stars": 16415,
+            "stars": 16418,
             "topics": [
               "build-tool",
               "devops",
@@ -154,7 +154,7 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T17:30:43Z",
-            "open_issues": 437,
+            "open_issues": 438,
             "owner": "ninja-build",
             "repo": "ninja",
             "stars": 13399,
@@ -326,7 +326,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T19:41:50.237Z",
+    "last_updated": "2026-12-02T03:29:52.349Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list about Make resources 🛠",
