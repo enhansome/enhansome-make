@@ -19,7 +19,7 @@
             "open_issues": 48,
             "owner": "checkmake",
             "repo": "checkmake",
-            "stars": 1221,
+            "stars": 1222,
             "topics": [
               "hacktoberfest",
               "lint",
@@ -106,7 +106,7 @@
             "open_issues": 176,
             "owner": "casey",
             "repo": "just",
-            "stars": 36963,
+            "stars": 36988,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:23.699Z"
@@ -123,11 +123,11 @@
             "id": 83252983,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-02T00:17:45Z",
-            "open_issues": 195,
+            "last_commit": "2026-12-03T00:20:10Z",
+            "open_issues": 196,
             "owner": "go-task",
             "repo": "task",
-            "stars": 16418,
+            "stars": 16421,
             "topics": [
               "build-tool",
               "devops",
@@ -153,11 +153,11 @@
             "id": 1335132,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T17:30:43Z",
-            "open_issues": 438,
+            "last_commit": "2026-12-02T18:52:46Z",
+            "open_issues": 439,
             "owner": "ninja-build",
             "repo": "ninja",
-            "stars": 13399,
+            "stars": 13400,
             "topics": []
           },
           "first_seen": "2026-08-28T18:59:23.699Z"
@@ -326,7 +326,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T03:29:52.349Z",
+    "last_updated": "2026-12-03T08:10:55.130Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list about Make resources 🛠",
